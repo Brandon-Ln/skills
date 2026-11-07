@@ -4,10 +4,18 @@ English | [简体中文](README.zh-CN.md)
 
 Agent Skills maintained and customized by Brandon.
 
+## Skills
+
+| Skill            | Description                                                                                  |
+| ---------------- | -------------------------------------------------------------------------------------------- |
+| `batch-grill-me` | Clarify ideas and requirements through rounds of batched questions.                          |
+| `explain-diff`   | Explain code changes with a self-contained HTML document, diagrams, and an interactive quiz. |
+
 ## Installation
 
 ```bash
 npx skills add Brandon-Ln/skills --skill batch-grill-me
+npx skills add Brandon-Ln/skills --skill explain-diff
 ```
 
 List available skills, or install specifically for Codex:
