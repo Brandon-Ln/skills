@@ -1,0 +1,4 @@
+interface:
+  display_name: '讲解代码变更'
+  short_description: '生成包含系统背景、核心思路、代码走读、图示与交互测验的 HTML 变更说明'
+  default_prompt: '请使用 $explain-diff 为指定的代码变更生成一份包含图示和交互测验的自包含 HTML 说明文档。'
