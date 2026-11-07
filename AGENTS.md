@@ -5,3 +5,7 @@
 - 描述与正文使用中文，保留工具名、命令和配置字段的原名。翻译保留原始行为，定制内容明确标注。
 - skill 依赖的资料和脚本放在自身目录内，使用相对路径；不得依赖仓库根目录、其他 skills 或本机绝对路径。
 - 引入或修改社区内容时，保留作者、来源和适用许可证；仅记录已核实的版本信息。
+
+## 参考指南
+
+编写和维护 skill 时，参考 OpenAI 的实践指南：[Rethinking skills and prompts for GPT-6 Astra](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra)。
