@@ -6,15 +6,17 @@
 
 ## Skills
 
-| Skill            | 说明                                                 |
-| ---------------- | ---------------------------------------------------- |
-| `batch-grill-me` | 通过多轮批量提问，梳理想法、细化需求并达成共同理解。 |
-| `explain-diff`   | 生成自包含的 HTML 代码变更说明，包含图示与交互测验。 |
+| Skill             | 说明                                                 |
+| ----------------- | ---------------------------------------------------- |
+| `batch-grill-me`  | 通过多轮批量提问，梳理想法、细化需求并达成共同理解。 |
+| `code-simplifier` | 简化近期改动或指定代码，保持行为不变，提高可读性。   |
+| `explain-diff`    | 生成自包含的 HTML 代码变更说明，包含图示与交互测验。 |
 
 ## 安装
 
 ```bash
 npx skills add Brandon-Ln/skills --skill batch-grill-me
+npx skills add Brandon-Ln/skills --skill code-simplifier
 npx skills add Brandon-Ln/skills --skill explain-diff
 ```
 

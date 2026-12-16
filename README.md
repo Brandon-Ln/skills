@@ -6,15 +6,17 @@ Agent Skills maintained and customized by Brandon.
 
 ## Skills
 
-| Skill            | Description                                                                                  |
-| ---------------- | -------------------------------------------------------------------------------------------- |
-| `batch-grill-me` | Clarify ideas and requirements through rounds of batched questions.                          |
-| `explain-diff`   | Explain code changes with a self-contained HTML document, diagrams, and an interactive quiz. |
+| Skill             | Description                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------- |
+| `batch-grill-me`  | Clarify ideas and requirements through rounds of batched questions.                          |
+| `code-simplifier` | Simplify recent changes or selected code for readability while preserving behavior.          |
+| `explain-diff`    | Explain code changes with a self-contained HTML document, diagrams, and an interactive quiz. |
 
 ## Installation
 
 ```bash
 npx skills add Brandon-Ln/skills --skill batch-grill-me
+npx skills add Brandon-Ln/skills --skill code-simplifier
 npx skills add Brandon-Ln/skills --skill explain-diff
 ```
 
