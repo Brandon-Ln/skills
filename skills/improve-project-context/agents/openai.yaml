@@ -1,0 +1,4 @@
+interface:
+  display_name: '精简项目上下文'
+  short_description: '直接删除过时、冗余的项目指令，保留关键约定和决策依据'
+  default_prompt: '请用 $improve-project-context 直接精简当前项目的 Agent 指令，删除过时和冗余的内容。'
